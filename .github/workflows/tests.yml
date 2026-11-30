@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements.txt
       - run: python -m pip install 'setuptools<81' wheel PyYAML
       - run: python -m pip install --no-build-isolation .
       - name: Verify collection and test the installed package
