@@ -1,5 +1,8 @@
 # nsaproxy project
 
+Proxy for the PowerDNS API that dispatches DNS records to external providers
+(AWS Route 53, CDNetworks).
+
 Full documentation: <https://nsaproxy.readthedocs.io/>
 
 ## Quickstart
