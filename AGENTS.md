@@ -40,6 +40,8 @@
 - Preserve supported interpreter matrices. Changing runners requires an explicit
   decision and collection parity.
 
+Current project runner: `unittest` for `tests`.
+
 ## Separate user and contributor documentation
 
 - Maintain two distinct entry points and tables of contents: user documentation
