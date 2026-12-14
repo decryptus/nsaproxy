@@ -158,7 +158,7 @@ man_pages = [
 #  dir menu entry, description, category)
 texinfo_documents = [
     (master_doc, 'nsaproxy', u'nsaproxy Documentation',
-     author, 'nsaproxy', 'One line description of project.',
+     author, 'nsaproxy', 'Proxy for the PowerDNS API that dispatches DNS records to external providers (AWS Route 53, CDNetworks)',
      'Miscellaneous'),
 ]
 

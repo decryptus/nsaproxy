@@ -1,5 +1,8 @@
 # nsaproxy project
 
+Proxy for the PowerDNS API that dispatches DNS records to external providers
+(AWS Route 53, CDNetworks).
+
 Full documentation: <https://nsaproxy.readthedocs.io/>
 
 ## Quickstart
@@ -8,7 +11,7 @@ Using nsaproxy in Docker
 
 `docker compose up -d`
 
-See [docker-compose.yml](docker-compose.yml)
+See [docker-compose.yml](https://github.com/decryptus/nsaproxy/blob/master/docker-compose.yml)
 
 ## Installation
 
@@ -26,5 +29,5 @@ pip install nsaproxy
 
 `nsaproxy -f -c <conffile> -p <pidfile> --logfile <logfile>`
 
-See [configuration validation](docs/configuration-validation.md) for YAML schema
+See [configuration validation](https://github.com/decryptus/nsaproxy/blob/master/docs/configuration-validation.md) for YAML schema
 coverage and compatibility.
