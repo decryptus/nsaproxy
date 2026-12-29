@@ -19,6 +19,14 @@ See [docker-compose.yml](https://github.com/decryptus/nsaproxy/blob/master/docke
 pip install nsaproxy
 ```
 
+PyPI currently serves 0.1.58; the 0.1.59 and 0.1.60 PyPI uploads did not
+complete. Until they are published, install 0.1.60 from its
+[GitHub release](https://github.com/decryptus/nsaproxy/releases/tag/v0.1.60):
+
+```sh
+pip install https://github.com/decryptus/nsaproxy/releases/download/v0.1.60/nsaproxy-0.1.60-py3-none-any.whl
+```
+
 ## Running
 
 ### Running daemon

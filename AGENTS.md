@@ -40,7 +40,21 @@
 - Preserve supported interpreter matrices. Changing runners requires an explicit
   decision and collection parity.
 
-Current project runner: `unittest` for `tests`.
+Current project runner: `unittest` for `tests` (Python 3.11 and 3.12 in CI).
+Reproduce the CI commands from `.github/workflows/tests.yml` and `pypi.yml`:
+
+```sh
+python -m pip install 'setuptools<81' wheel PyYAML build twine
+python -m pip install --no-build-isolation .
+python .github/scripts/check-test-collection.py --runner unittest tests
+python -m unittest discover -s tests -v
+python -m build --no-isolation
+python -m twine check --strict dist/*
+```
+
+A push to `master` with a new `VERSION`/`RELEASE` creates the `v<version>`
+GitHub release (`.github/scripts/select-release.sh`) and then publishes to PyPI
+through the `pypi` environment. Verify the PyPI version after each release.
 
 ## Separate user and contributor documentation
 
